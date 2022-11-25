@@ -1,0 +1,1 @@
+BIDS starter kit: https://bids-standard.github.io/bids-starter-kit/folders_and_files/derivatives.html
