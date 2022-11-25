@@ -1,0 +1,5 @@
+1. Intro
+2. [BIDS](https://github.com/tbortolini/fMRI_processing/wiki/BIDS)
+3. Quality Control
+4. Pre-processing
+5. Statistical analysis
